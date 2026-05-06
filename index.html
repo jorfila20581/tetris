@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Julen</title>
+
+    <style>
+        #start-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            z-index: 10;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body onload="inicia()">
+
+    <div id="start-screen">
+        <h1>TETRIS</h1>
+        <p>Haz click para empezar</p>
+    </div>
+
+    <canvas id="canvas" style="border: 2px solid #000000"></canvas>
+
+    <audio id="musicafondo" loop>
+        <source src="cantina.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
